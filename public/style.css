@@ -1,0 +1,132 @@
+body {
+    background-color: #EDE9E6;
+}
+
+.title {
+    color: #5C4F4A;
+    font-weight: bold;
+}
+
+.home-paragraph {
+    color: #5C4F4A;
+}
+
+.book {
+    background-color: #cfcdcc;
+    width: 400pt;
+    height: 600pt;
+    border-radius: 7pt;
+    position: relative;
+    z-index: auto;
+
+    box-shadow: 
+        5px 5px 0px #cfcdcc,
+        10px 10px 0px #bbb9b8,
+        15px 15px 0px #cfcdcc,
+        20px 20px 0px #bbb9b8,
+        25px 25px 0px #cfcdcc;
+}
+
+.main-book-cover {
+    width: 800pt;
+    height: 600pt;
+    position: absolute;
+    background-color: #C9996B;
+    left: -90%;
+    border-radius: 7pt;
+    z-index: -1;
+}
+
+.book-cover {
+    width: 175pt;
+    height: 275pt;
+    border-radius: 5pt;
+    overflow: hidden;
+    float: left;
+}
+
+.book-title {
+    float: left
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: flex;
+    flex-direction: column;
+}
+
+.add {
+    top: 10%;
+    background-color: #5C4F4A;
+    
+}
+
+.edit {
+    top: 20%;
+    background-color: #8d8d8d;
+    
+}
+
+.delete {
+    top: 30%;
+    background-color: #8a5252;
+    
+}
+
+.next {
+    top: 40%;
+    background-color: #5C4F4A;
+}
+
+.previous {
+    top: 50%;   
+    background-color: #5C4F4A;
+}
+
+.label {
+    font-size: 15pt;
+    transform: rotate(-90deg);
+    color: #cfcdcc;
+}
+
+.button {
+    pointer-events: auto;
+    overflow: hidden;
+    position: absolute;
+    transition: all 1.25s cubic-bezier(.1,.81,.25,.95);
+    left: 102.5%;
+    transform: rotate(90deg);
+    border-radius: 10pt;
+    border-radius: 10pt;
+    height: 90pt;
+    width: 40pt;
+
+    pointer-events: auto;  /* buttons can be hovered */
+}
+
+.button-hover {
+    height: 100pt;
+}
+
+/* ANIMATIONS */
+
+@keyframes click {
+    
+}
+
+/* FONTS */
+
+.roboto {
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+.playwrite {
+    font-family: "Playwrite NZ Guides", cursive;
+    font-weight: 400;
+    font-style: normal;
+}

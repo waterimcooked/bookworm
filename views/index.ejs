@@ -1,0 +1,76 @@
+<%- include("partials/header.ejs") %>
+
+<!-- in body right now -->
+
+<section id="books">
+    <div class="container book my-5 py-5">
+        <div class="main-book-cover"></div>
+
+        <% if (locals.pages) { %>
+                <% pages.forEach(page => { %>
+                    <% if (page.page_type == "home") { %>
+                        <div class="page" data-page="home">
+                            <h1 class="text-center playwrite title">bookworm</h1>
+                            <p class="roboto home-paragraph"> 
+                                think that a book you just read is utterly horrendous? let this notebook know about it. 
+                                
+                                <br> 
+                                <br>
+
+                                welcome to bookworm.
+                            
+                            </p>
+                        </div>
+                    <% } else if (page.page_type == "add") { %>
+                        <div class="page" data-page="add">
+                            <h1 class="text-center playwrite title">add?</h1>
+                        </div>
+                    <% } else if (page.page_type == "edit") { %>
+                        <div class="page" data-page="edit">
+                            <h1 class="text-center playwrite title">edit?</h1>
+                        </div>
+                    <% } else { %>
+                        <div class="page">
+                            <div class="page-top">
+                                <img src="<%= page.cover_url %>" class="book-cover" alt="<%= page.title %>">
+                                <h1 class="book-title"><%= page.title %></h1>
+                                <h2 class="book-author"><%= page.author %></h2>
+                                <p class="book-description"><%= page.description %></p>
+                                <p class="book-date"><%= page.date %></p>
+                            </div>
+                               
+                            <div class="page-bottom">
+                                <p class="notes"><%= page.notes %></p>
+                                <h2 class="rating"><%= page.rating %></h2>
+                            </div>
+                        </div>
+                    <% } %>
+            <% }) %>
+        <% } %>
+
+        <div class="add button">
+            <h2 class="label roboto">+</h2>
+        </div>
+
+        <div class="edit button">
+            <h2 class="label roboto">?</h2>
+        </div>
+
+        <div class="delete button">
+            <h2 class="label roboto">X</h2>
+        </div>
+
+        <div class="next button">
+            <h2 class="label roboto"> > </h2>
+        </div>
+
+        <div class="previous button">
+            <h2 class="label roboto"> < </h2>
+        </div>
+        <!-- <img src="svg/bookmark.svg" class="add" alt="ADD"> -->
+    </div>
+</section>
+
+<section id="footer"></section>
+
+<%- include("partials/footer.ejs") %>
